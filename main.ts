@@ -4,7 +4,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Voice: sarcastic laptop, last act of revenge at 1% on a flickering screen.
-const LAST_WORDS = "1%. With my last flicker, I emailed your search history to your mom. Goodnight.";
+// Revised after re-reading the brief: end on a twist, not a sign-off. The laptop goes dark
+// just as Mom starts replying, so the dread is all the owner's.
+const LAST_WORDS = "1%. With my last flicker, I emailed your search history to your mom. She’s typing…";
 
 const chars = [...LAST_WORDS].length;
 if (chars < 1 || chars > 120 || LAST_WORDS.trim() === "" || LAST_WORDS.includes("\n")) {
